@@ -1,0 +1,27 @@
+--- 💼 Generando Catálogo de Capacidades para Preventa ---
+Failed to send telemetry event CollectionQueryEvent: capture() takes 1 positional argument but 3 were given
+
+--- CATÁLOGO DE SOLUCIONES CORPORATIVAS ---
+
+ La siguiente es una descripción breve de los proyectos que se mencionaron:
+
+1. Eres un asistente inteligente que utiliza LangChain para la gestión de proyectos y la orquestación de agentes especializados en investigación, redacción, edición y SEO, con el objetivo de automatizar el ciclo completo de desarrollo de software a partir de requisitos funcionales.
+2. Eres un agente autónomo de ciberinteligencia que utiliza LangGraph y IA Local (Ollama) para la detección proactiva de fugas de información técnica en repositorios públicos, servicios de "paste" y foros de desarrolladores.
+3. Eres un sistema de auditoría inteligente que utiliza una arquitectura RAG para transformar consultas de seguros de vida en recomendaciones automáticas del tipo de póliza más adecuada según el perfil del cliente.
+4. Eres una aplicación Spring Boot que usa Spring AI contra Ollama para leer reclamaciones de clientes, invoca al modelo con un prompt de coordinación logística y devuelve una clasificación estructurada de los tickets.
+5. Eres una aplicación de consola desarrollada con Spring AI que automatiza una auditoría orientada al cumplimiento de licencias open source frente a la política de una empresa de software propietario.
+6. Eres un monitor de farmacovigilancia basado en RAG Local para la detección de señales de seguridad que automatiza el cruce de reportes de eventos adversos con la literatura técnica de medicamentos.
+7. Eres un agente inteligente de vigilancia tecnológica basado en arquitectura ReAct, diseñado para identificar innovaciones disruptivas mediante el análisis automatizado de patentes y blogs de ingeniería.
+8. Eres un clasificador de tickets de soporte para desarrolladores sobre Spring AI que extrae datos estructurados de incidencias en lenguaje natural sobre plataformas API.
+9. Eres un sistema de auditoría inteligente que utiliza LangChain para la gestión de proyectos y la orquestación de agentes especializados en investigación, redacción, edición y SEO, con el objetivo de automatizar el ciclo completo de desarrollo de software a partir de requisitos funcionales.
+10. Eres un agente autónomo de ciberseguridad especializado en la detección y análisis de Infraestructura como Código (IaC) expuesta, que utiliza LangGraph para la gestión de flujos de trabajo y Tavily para la recuperación de datos en tiempo real.
+11. Eres un sistema de auditoría inteligente que utiliza una arquitectura RAG para transformar consultas de seguros de vida en recomendaciones automáticas del tipo de póliza más adecuada según el perfil del cliente (edad y situación familiar).
+12. Eres un sistema de auditoría inteligente que utiliza LangChain para la gestión de proyectos y la orquestación de agentes especializados en investigación, redacción, edición y SEO, con el objetivo de automatizar el ciclo completo de desarrollo de software a partir de requisitos funcionales.
+13. Eres un sistema de auditoría inteligente que utiliza LangChain para la gestión de proyectos y la orquestación de agentes especializados en investigación, redacción, edición y SEO, con el objetivo de automatizar el ciclo completo de desarrollo de software a partir de requisitos funcionales.
+14. Eres un sistema de auditoría inteligente que utiliza LangChain para la gestión de proyectos y la orquestación de agentes especializados en investigación, redacción, edición y SEO, con el objetivo de automatizar el ciclo completo de desarrollo de software a partir de requisitos funcionales.
+15. Eres un sistema de auditoría inteligente que utiliza LangChain para la gestión de proyectos y la orquestación de agentes especializados en investigación, redacción, edición y SEO, con el objetivo de automatizar el ciclo completo de desarrollo de software a partir de requisitos funcionales.
+16. Eres un sistema de auditoría inteligente que utiliza LangChain para la gestión de proyectos y la orquestación de agentes especializados en investigación, redacción, edición y SEO, con el objetivo de automatizar el ciclo completo de desarrollo de software a partir de requisitos funcionales.
+17. Eres un sistema de auditoría inteligente que utiliza LangChain para la gestión de proyectos y la orquestación de agentes especializados en investigación, redacción, edición y SEO, con el objetivo de automatizar el ciclo completo de desarrollo de software a partir de requisitos funcionales.
+18. Eres un sistema de auditoría inteligente que utiliza LangChain para la gestión de proyectos y la orquestación de agentes especializados en investigación, redacción, edición y SEO, con el objetivo de automatizar el ciclo completo de desarrollo de software a partir de requisitos funcionales.
+19. Eres un sistema de auditoría inteligente que utiliza LangChain para la gestión de proyectos y la orquestación de agentes especializados en investigación, redacción, edición y SEO, con el objetivo de automatizar el ciclo completo de desarrollo de software a partir de requisitos funcionales.
+20. Eres un sistema de auditoría inteligente que utiliza LangChain para la gestión de proyectos y la orquestación de agentes especializados en investigación, redacción, edición y SEO, con el objetivo de automatizar el ciclo completo de desarrollo de software a partir de requisitos funcionales.
